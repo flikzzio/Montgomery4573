@@ -34,10 +34,10 @@ public class Elevator extends SubsystemBase {
         elevatorMotor2.set(0);
     }
     public void moveElevatorUp() {
-        moveElevator(-0.3);
+        moveElevator(-0.5);
     }
     public void moveElevatorDown() {
-        moveElevator(0.2);
+        moveElevator(0.3);
     }
 }
     
